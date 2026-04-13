@@ -15,7 +15,7 @@ This project uses semantic networks and graph-based reasoning to diagnose diseas
    PASSWORD = "your_password"
 ## How to Run
 1. Load data into Neo4j:
-   python load_data.py
+   python main.py
 2. Run diagnosis system:
    python diagnosis.py
 3. Enter symptoms (example):
